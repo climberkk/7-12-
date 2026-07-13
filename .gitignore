@@ -1,0 +1,17 @@
+# Keil MDK
+*.uvopt
+*.uvgui.*
+*.dep
+*.crf
+*.o
+*.d
+*.axf
+*.htm
+*.lnp
+*.lst
+*.scvd
+*.build_log.htm
+Listings/
+Output/
+Objects/
+RTE/
